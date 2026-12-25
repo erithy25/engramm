@@ -564,8 +564,8 @@
         turns: [
           {
             you: "Forget my sister's name.",
-            bot: { answer: "Done. The entry is deleted, not hidden.", chips: [{ t: "Removed from memory", k: "memory" }] },
-            source: { none: "Deleted from memory and recorded in the log." },
+            bot: { answer: "Done. I will no longer use that entry.", chips: [{ t: "Removed from memory", k: "memory" }] },
+            source: { none: "Removed from memory. Local files on your device can still hold the original text until you delete them." },
             remove: LENA,
           },
         ],
