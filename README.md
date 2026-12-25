@@ -29,7 +29,7 @@ not their mistakes?
   each word (split, one letter more or less, a near form). If a variant makes the whole message much more likely, the
   word counts as a mistake and is not learned, and a sentence with a clear mistake is not learned at all.
 
-Everything learned stays on the user's computer and can be deleted exactly.
+Everything learned stays on the user's computer. Forgetting removes an entry from the memory; local files on the user's device can still hold the original text until they are deleted.
 
 ## Results
 
